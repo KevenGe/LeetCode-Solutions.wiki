@@ -1,1 +1,0 @@
-Footer is good.
